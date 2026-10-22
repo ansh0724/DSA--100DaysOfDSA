@@ -36,23 +36,22 @@ using namespace std;
 //     }
 //     return fab(n-1)+fab(n-2);
 // }
-
-bool sorted(const int arr[], int n){
-    // arr = {1,2,3,4,5}
-    if(arr[n]==1){
-        return arr[n];
-    }
-    if(arr[n-1]>> arr[n-2]){
+#include <vector>
+bool sorted(vector<int>& arr, int n) {
+    
+    if (n == 0 || n == 1)
         return true;
-    }else{
-        return false;
-    }
 
+    if (arr[n - 2] > arr[n - 1])
+        return false;
+
+    return sorted(arr, n - 1);
 }
 
-int main(){
-    // cout << fab(6)<<endl; 
-    int arr[] = {1,2,3,4,5};
-    int n = 5;
-    cout << sorted(arr,n);
+int main() {
+    vector<int> arr = {1, 2, 3, 4, 5};
+
+    cout << sorted(arr, arr.size());
+
+    return 0;
 }
