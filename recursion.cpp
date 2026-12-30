@@ -1,6 +1,6 @@
-#include <iostream>
-#include <vector>
-using namespace std;
+// #include <iostream>
+// #include <vector>
+// using namespace std;
 // // void printNum(int n){
 // //     if(n == 1){
 // //         cout << "1"<<"";
@@ -94,8 +94,28 @@ using namespace std;
     
 // }
 
+// void printSubsets(vector<int>& arr, int index, vector<int>& current){
+//     //base case
+//     if(index == arr.size()){
+//         cout << "[";
+//         for(int x : current){
+//             cout << x<<" ";
+//         }
+//         cout <<"]"<<endl;
+//     }
 
-int main(){
-    vector<int> arr = {1,2,3};
-    
-}
+//     //choice 1
+//     current.push_back(arr[index]);
+//     printSubsets(arr,index+1,current);
+
+//     current.pop_back();
+// }
+
+// int main(){
+//     vector<int> arr = {1,2,3};
+
+// }
+ 
+
+
+
